@@ -1,0 +1,60 @@
+# Бинарные файлы и исполняемые программы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go-blog-api
+app
+server
+
+# Файлы покрытия тестами
+*.out
+coverage.out
+coverage.html
+coverage.xml
+*.coverprofile
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Go специфичные файлы
+# Кэш модулей (можно оставить, но обычно игнорируют для больших проектов)
+# vendor/  # раскомментируйте, если используете vendor
+
+# Временные директории
+tmp/
+temp/
+dist/
+build/
+bin/
+
+# Переменные окружения (если есть .env файлы)
+.env
+.env.local
+.env.*.local
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+
+# Локальные конфигурации
+config.local.*
+*.local
